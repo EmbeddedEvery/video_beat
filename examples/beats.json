@@ -1,0 +1,10 @@
+{
+  "music": "/绝对路径/音乐.mp3",
+  "duration": 78.8,
+  "sampleRate": 22050,
+  "bpmEstimate": 120,
+  "minIntervalSec": 5,
+  "maxIntervalSec": 30,
+  "beats": [5.2, 12.4, 20.1, 28.6, 36.0, 45.5, 55.0, 65.2],
+  "exportedAt": "2026-01-01T00:00:00.000Z"
+}
